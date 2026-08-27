@@ -1,0 +1,22 @@
+{
+    "name": "have-blue-theme",
+    "displayName": "Have Blue",
+    "description": "Tomorrow Night Blue with a darker background and custom syntax colors",
+    "version": "0.0.1",
+    "publisher": "local",
+    "engines": {
+        "vscode": "^1.0.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Have Blue",
+                "uiTheme": "vs-dark",
+                "path": "./themes/have-blue-color-theme.json"
+            }
+        ]
+    }
+}
